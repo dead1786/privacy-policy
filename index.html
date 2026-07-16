@@ -1,82 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — Mark Camera</title>
+<title>時間相機 — 隱私政策</title>
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.7;
-    color: #1a1a1a;
-    background: #fff;
-    padding: 40px 24px 80px;
-    max-width: 680px;
-    margin: 0 auto;
-  }
-  h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
-  .subtitle { color: #666; font-size: 14px; margin-bottom: 32px; }
-  h2 { font-size: 18px; font-weight: 600; margin: 28px 0 12px; }
-  p, li { font-size: 15px; color: #333; }
-  p { margin-bottom: 12px; }
-  ul { padding-left: 20px; margin-bottom: 12px; }
-  li { margin-bottom: 6px; }
-  a { color: #2563eb; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .divider { border: none; border-top: 1px solid #e5e5e5; margin: 32px 0; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #111; color: #e5e5e5; }
-    p, li { color: #ccc; }
-    .subtitle { color: #999; }
-    .divider { border-color: #333; }
-  }
+  body { font-family: -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif;
+         line-height: 1.8; max-width: 780px; margin: 0 auto; padding: 24px 20px 80px;
+         color: #1a1a1a; background: #fff; }
+  h1 { font-size: 1.6rem; border-bottom: 3px solid #FF6D00; padding-bottom: 10px; }
+  h2 { font-size: 1.2rem; margin-top: 32px; color: #E65100; }
+  .updated { color: #666; font-size: 0.9rem; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: #FF6D00; }
+  .en { color: #555; font-size: 0.92rem; }
+  hr { border: none; border-top: 1px solid #eee; margin: 40px 0; }
 </style>
 </head>
 <body>
 
-<h1>Privacy Policy</h1>
-<p class="subtitle">Mark Camera &middot; Effective Date: July 13, 2026</p>
+<h1>時間相機 隱私政策</h1>
+<p class="updated">最後更新：2026 年 7 月 16 日</p>
 
-<p>This Privacy Policy describes how Mark Camera ("the App") handles your information. The App is developed and maintained by an independent developer. We are committed to protecting your privacy and being transparent about what data the App accesses and how it is used.</p>
+<p>「時間相機」（Time Camera，以下稱「本 App」）是由獨立開發者提供的工程維運浮水印相機工具。我們非常重視您的隱私，本政策說明本 App 如何處理您的資料。</p>
 
-<h2>Information the App Accesses</h2>
-<p>The App requires access to certain device features to function properly:</p>
+<h2>一、我們不收集個人身分資料</h2>
 <ul>
-  <li><strong>Camera</strong> — to capture photos and videos.</li>
-  <li><strong>Location (GPS)</strong> — to display location-based watermarks (address, coordinates, altitude). Location data is used only at the moment of capture and is embedded directly into the watermark on the photo or video.</li>
-  <li><strong>Storage</strong> — to read photos from your gallery and save watermarked photos and videos to your device.</li>
-  <li><strong>Microphone</strong> — to record audio when capturing video.</li>
+  <li>本 App <strong>不需要註冊帳號</strong>、不建立使用者檔案。</li>
+  <li><strong>不收集</strong>姓名、電話、Email 等個人身分資訊。</li>
+  <li><strong>不投放廣告</strong>、不使用任何廣告或行為追蹤 SDK。</li>
+  <li>不會將您的資料販售或分享給第三方。</li>
 </ul>
 
-<h2>Information We Do Not Collect</h2>
+<h2>二、資料儲存於您的裝置本機</h2>
 <ul>
-  <li>We do <strong>not</strong> collect personally identifiable information (name, email, phone number, etc.).</li>
-  <li>We do <strong>not</strong> use advertising SDKs or ad tracking.</li>
-  <li>We do <strong>not</strong> share, sell, or transfer your data to any third party.</li>
-  <li>We do <strong>not</strong> maintain user accounts or require registration.</li>
+  <li>您拍攝的照片、影片，以及您輸入的浮水印欄位內容（如維運站點、維運內容、維運工程師），皆<strong>儲存在您的裝置本機</strong>。</li>
+  <li>這些內容<strong>不會上傳</strong>到我們的伺服器。</li>
 </ul>
 
-<h2>Crash Reporting</h2>
-<p>The App uses <strong>Firebase Crashlytics</strong> to collect anonymous crash reports. These reports include device model, operating system version, and stack traces. They do not contain any personal information, photos, or location data. Crash data is used solely to identify and fix bugs.</p>
+<h2>三、App 使用的權限與用途</h2>
+<ul>
+  <li><strong>相機</strong>：拍攝照片與錄影。</li>
+  <li><strong>麥克風</strong>：錄影時收音（僅在您主動錄影時使用）。</li>
+  <li><strong>相簿 / 儲存空間</strong>：將照片、影片存入裝置相簿，以及讀取您選取的既有照片進行後製加浮水印。</li>
+  <li><strong>網路</strong>：用於（1）從您自行設定的 Google 試算表讀取「維運站點」名稱清單；（2）當機診斷回報。這些連線<strong>不會傳送您的個人身分資料</strong>。</li>
+</ul>
 
-<h2>Weather Data</h2>
-<p>When you use a weather watermark, the App queries a third-party weather API to retrieve current weather conditions for your approximate location. This query is made in real time and is not logged or stored on any server. No location history is maintained.</p>
+<h2>四、維運站點清單（Google 試算表）</h2>
+<p>若您啟用站名同步功能，本 App 會從您指定的 Google 試算表「發布為 CSV」的公開連結，讀取站點名稱清單，供輸入時模糊篩選使用。此為<strong>單向讀取</strong>，本 App 不會將任何資料寫入或回傳至該試算表，也不會上傳您的輸入內容。</p>
 
-<h2>Data Storage</h2>
-<p>All photos, videos, watermark settings, and app preferences are stored <strong>locally on your device</strong>. The App does not upload your content to any cloud service or remote server.</p>
+<h2>五、當機診斷（Crash Reports）</h2>
+<p>為維持 App 穩定，本 App 可能透過 Firebase Crashlytics 收集匿名的當機診斷資訊（如裝置型號、作業系統版本、當機堆疊）。這些資訊<strong>不包含</strong>可識別個人身分的資料。</p>
 
-<h2>Children's Privacy</h2>
-<p>The App is not directed at children under the age of 13. We do not knowingly collect any information from children.</p>
+<h2>六、兒童隱私</h2>
+<p>本 App 並非針對 13 歲以下兒童設計，我們不會刻意收集兒童的個人資料。</p>
 
-<h2>Changes to This Policy</h2>
-<p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date.</p>
+<h2>七、政策變更</h2>
+<p>本政策如有更新，將於本頁面公布並更新上方「最後更新」日期。</p>
 
-<hr class="divider">
+<h2>八、聯絡我們</h2>
+<p>如對本隱私政策有任何疑問，請來信：<a href="mailto:dead1786@gmail.com">dead1786@gmail.com</a></p>
 
-<h2>Contact</h2>
-<p>If you have any questions about this Privacy Policy, please contact us at:<br>
-<a href="mailto:dead1786@gmail.com">dead1786@gmail.com</a></p>
+<hr>
+
+<h1>Time Camera Privacy Policy</h1>
+<p class="updated en">Last updated: July 16, 2026</p>
+<p class="en">"Time Camera" is a watermark camera tool for field engineering and maintenance documentation, provided by an independent developer.</p>
+<h2 class="en">Summary</h2>
+<ul class="en">
+  <li>We do <strong>not</strong> collect personally identifiable information, require accounts, show ads, or use tracking SDKs.</li>
+  <li>Your photos, videos, and watermark field content are stored <strong>locally on your device</strong> and are never uploaded to our servers.</li>
+  <li>Permissions used: Camera (capture), Microphone (video audio only), Storage/Photos (save & re-watermark), Network.</li>
+  <li>Network is used only to (1) read a site-name list from a Google Sheets published CSV link you configure — read-only, no personal data sent — and (2) anonymous crash reporting via Firebase Crashlytics (no personal data).</li>
+  <li>Not directed to children under 13.</li>
+  <li>Contact: <a href="mailto:dead1786@gmail.com">dead1786@gmail.com</a></li>
+</ul>
 
 </body>
 </html>

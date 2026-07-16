@@ -1,79 +1,81 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>隱私權政策 - 小小雯消消樂</title>
-    <style>
-        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; color: #333; }
-        h1 { color: #ec4899; }
-        h2 { color: #be185d; margin-top: 30px; }
-        ul { margin-bottom: 20px; }
-        li { margin-bottom: 10px; }
-        a { color: #3b82f6; }
-        .back-btn {
-            display: inline-block;
-            background-color: #ec4899;
-            color: white;
-            padding: 10px 20px;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: bold;
-            margin-bottom: 20px;
-            cursor: pointer;
-            border: none;
-        }
-        .back-btn:hover {
-            background-color: #db2777;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>時間相機 — 隱私政策</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif;
+         line-height: 1.8; max-width: 780px; margin: 0 auto; padding: 24px 20px 80px;
+         color: #1a1a1a; background: #fff; }
+  h1 { font-size: 1.6rem; border-bottom: 3px solid #FF6D00; padding-bottom: 10px; }
+  h2 { font-size: 1.2rem; margin-top: 32px; color: #E65100; }
+  .updated { color: #666; font-size: 0.9rem; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: #FF6D00; }
+  .en { color: #555; font-size: 0.92rem; }
+  hr { border: none; border-top: 1px solid #eee; margin: 40px 0; }
+</style>
 </head>
 <body>
-    <button onclick="window.location.href='/'" class="back-btn">← 返回遊戲</button>
 
-    <h1>隱私權政策</h1>
-    <p>生效日期：2025年12月1日</p>
+<h1>時間相機 隱私政策</h1>
+<p class="updated">最後更新：2026 年 7 月 16 日</p>
 
-    <p>歡迎使用「小小雯消消樂」（以下簡稱「本應用」）。我們非常重視您的隱私權。本隱私權政策將說明我們如何收集、使用、保護您的個人資訊。</p>
+<p>「時間相機」（Time Camera，以下稱「本 App」）是由獨立開發者提供的工程維運浮水印相機工具。我們非常重視您的隱私，本政策說明本 App 如何處理您的資料。</p>
 
-    <h2>1. 我們收集的資訊</h2>
-    <p>為了提供遊戲服務與進度儲存功能，我們可能會收集以下類型的資訊：</p>
-    <ul>
-        <li><strong>帳戶資訊：</strong> 當您註冊或登入時，我們會收集您的電子郵件地址、暱稱以及由 Firebase Authentication 提供的唯一識別碼 (UID)。</li>
-        <li><strong>遊戲數據：</strong> 為了同步您的遊戲進度，我們會儲存您的遊戲等級、分數、成就、道具庫存及設定偏好。這些資料會儲存在 Google Firestore 雲端資料庫中。</li>
-        <li><strong>裝置資訊：</strong> 我們可能會收集與您裝置相關的非識別性技術資訊（如操作系統版本），以優化遊戲體驗。</li>
-    </ul>
+<h2>一、我們不收集個人身分資料</h2>
+<ul>
+  <li>本 App <strong>不需要註冊帳號</strong>、不建立使用者檔案。</li>
+  <li><strong>不收集</strong>姓名、電話、Email 等個人身分資訊。</li>
+  <li><strong>不投放廣告</strong>、不使用任何廣告或行為追蹤 SDK。</li>
+  <li>不會將您的資料販售或分享給第三方。</li>
+</ul>
 
-    <h2>2. 第三方服務</h2>
-    <p>本應用使用以下第三方服務，這些服務可能會根據其隱私權政策收集與使用您的資料：</p>
-    <ul>
-        <li><strong>Google Firebase：</strong> 用於身份驗證 (Authentication) 與資料庫 (Firestore) 服務。請參閱 <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase 隱私權政策</a>。</li>
-        <li><strong>Google AdMob（如適用）：</strong> 我們可能會在遊戲中展示廣告。AdMob 可能會使用 Cookies 或廣告 ID 來提供個人化廣告。您可以透過裝置設定來管理廣告追蹤偏好。請參閱 <a href="https://policies.google.com/technologies/ads" target="_blank">Google 廣告隱私權條款</a>。</li>
-    </ul>
+<h2>二、資料儲存於您的裝置本機</h2>
+<ul>
+  <li>您拍攝的照片、影片，以及您輸入的浮水印欄位內容（如維運站點、維運內容、維運工程師），皆<strong>儲存在您的裝置本機</strong>。</li>
+  <li>這些內容<strong>不會上傳</strong>到我們的伺服器。</li>
+</ul>
 
-    <h2>3. 資料使用方式</h2>
-    <p>我們收集的資訊僅用於以下用途：</p>
-    <ul>
-        <li>驗證您的身份並確保帳戶安全。</li>
-        <li>儲存與恢復您的遊戲進度，讓您能在不同裝置上遊玩。</li>
-        <li>維護全球排行榜功能。</li>
-        <li>分析遊戲使用情況以改善功能與修復錯誤。</li>
-    </ul>
+<h2>三、App 使用的權限與用途</h2>
+<ul>
+  <li><strong>相機</strong>：拍攝照片與錄影。</li>
+  <li><strong>麥克風</strong>：錄影時收音（僅在您主動錄影時使用）。</li>
+  <li><strong>相簿 / 儲存空間</strong>：將照片、影片存入裝置相簿，以及讀取您選取的既有照片進行後製加浮水印。</li>
+  <li><strong>網路</strong>：用於（1）從您自行設定的 Google 試算表讀取「維運站點」名稱清單；（2）當機診斷回報。這些連線<strong>不會傳送您的個人身分資料</strong>。</li>
+</ul>
 
-    <h2>4. 資料安全</h2>
-    <p>我們採用業界標準的安全措施（如 HTTPS 加密傳輸）來保護您的資料。您的密碼經過加密處理，我們無法讀取您的原始密碼。</p>
+<h2>四、維運站點清單（Google 試算表）</h2>
+<p>若您啟用站名同步功能，本 App 會從您指定的 Google 試算表「發布為 CSV」的公開連結，讀取站點名稱清單，供輸入時模糊篩選使用。此為<strong>單向讀取</strong>，本 App 不會將任何資料寫入或回傳至該試算表，也不會上傳您的輸入內容。</p>
 
-    <h2>5. 您的權利</h2>
-    <p>您擁有以下權利：</p>
-    <ul>
-        <li><strong>存取與更正：</strong> 您可以在遊戲內的個人檔案頁面查看並修改您的暱稱。</li>
-        <li><strong>刪除資料：</strong> 如果您希望刪除您的帳戶及所有相關遊戲數據，請透過遊戲內的開發者聯繫方式或發送電子郵件至 support@example.com 聯繫我們，我們將協助您進行刪除。</li>
-    </ul>
+<h2>五、當機診斷（Crash Reports）</h2>
+<p>為維持 App 穩定，本 App 可能透過 Firebase Crashlytics 收集匿名的當機診斷資訊（如裝置型號、作業系統版本、當機堆疊）。這些資訊<strong>不包含</strong>可識別個人身分的資料。</p>
 
-    <h2>6. 政策更新</h2>
-    <p>我們可能會不時更新本隱私權政策。更新後的政策將公佈於本頁面，建議您定期查看。</p>
+<h2>六、兒童隱私</h2>
+<p>本 App 並非針對 13 歲以下兒童設計，我們不會刻意收集兒童的個人資料。</p>
 
-    <h2>7. 聯絡我們</h2>
-    <p>如果您對本隱私權政策有任何疑問，請聯絡我們。</p>
+<h2>七、政策變更</h2>
+<p>本政策如有更新，將於本頁面公布並更新上方「最後更新」日期。</p>
+
+<h2>八、聯絡我們</h2>
+<p>如對本隱私政策有任何疑問，請來信：<a href="mailto:dead1786@gmail.com">dead1786@gmail.com</a></p>
+
+<hr>
+
+<h1>Time Camera Privacy Policy</h1>
+<p class="updated en">Last updated: July 16, 2026</p>
+<p class="en">"Time Camera" is a watermark camera tool for field engineering and maintenance documentation, provided by an independent developer.</p>
+<h2 class="en">Summary</h2>
+<ul class="en">
+  <li>We do <strong>not</strong> collect personally identifiable information, require accounts, show ads, or use tracking SDKs.</li>
+  <li>Your photos, videos, and watermark field content are stored <strong>locally on your device</strong> and are never uploaded to our servers.</li>
+  <li>Permissions used: Camera (capture), Microphone (video audio only), Storage/Photos (save & re-watermark), Network.</li>
+  <li>Network is used only to (1) read a site-name list from a Google Sheets published CSV link you configure — read-only, no personal data sent — and (2) anonymous crash reporting via Firebase Crashlytics (no personal data).</li>
+  <li>Not directed to children under 13.</li>
+  <li>Contact: <a href="mailto:dead1786@gmail.com">dead1786@gmail.com</a></li>
+</ul>
+
 </body>
 </html>
