@@ -21,7 +21,7 @@
 <body>
 
 <h1>時間相機 隱私政策</h1>
-<p class="updated">最後更新：2026 年 7 月 16 日</p>
+<p class="updated">最後更新：2026 年 11 月 5 日</p>
 
 <p>「時間相機」（Time Camera，以下稱「本 App」）是由獨立開發者提供的工程維運浮水印相機工具。我們非常重視您的隱私，本政策說明本 App 如何處理您的資料。</p>
 
@@ -35,7 +35,7 @@
 
 <h2>二、資料儲存於您的裝置本機</h2>
 <ul>
-  <li>您拍攝的照片、影片，以及您輸入的浮水印欄位內容（如維運站點、維運內容、維運工程師），皆<strong>儲存在您的裝置本機</strong>。</li>
+  <li>您拍攝的照片、影片，以及您輸入的浮水印欄位內容（如站點名稱、維運項目、維運人員、巡檢站名），皆<strong>儲存在您的裝置本機</strong>。</li>
   <li>這些內容<strong>不會上傳</strong>到我們的伺服器。</li>
 </ul>
 
@@ -44,35 +44,45 @@
   <li><strong>相機</strong>：拍攝照片與錄影。</li>
   <li><strong>麥克風</strong>：錄影時收音（僅在您主動錄影時使用）。</li>
   <li><strong>相簿 / 儲存空間</strong>：將照片、影片存入裝置相簿，以及讀取您選取的既有照片進行後製加浮水印。</li>
-  <li><strong>網路</strong>：用於（1）從您自行設定的 Google 試算表讀取「維運站點」名稱清單；（2）當機診斷回報。這些連線<strong>不會傳送您的個人身分資料</strong>。</li>
+  <li><strong>位置（精確／大概位置）</strong>：只在您切換到「巡檢」浮水印模式時才會詢問，用來在浮水印上顯示座標與地址，詳見第五節。不使用背景定位。</li>
+  <li><strong>網路</strong>：用於（1）從 Google 試算表讀取站點名稱清單與 App 版本資訊；（2）巡檢模式將座標換成地址（見第五節）；（3）當機診斷回報。這些連線<strong>不會傳送您的個人身分資料</strong>。</li>
 </ul>
 
 <h2>四、維運站點清單（Google 試算表）</h2>
 <p>若您啟用站名同步功能，本 App 會從您指定的 Google 試算表「發布為 CSV」的公開連結，讀取站點名稱清單，供輸入時模糊篩選使用。此為<strong>單向讀取</strong>，本 App 不會將任何資料寫入或回傳至該試算表，也不會上傳您的輸入內容。</p>
 
-<h2>五、當機診斷（Crash Reports）</h2>
+<h2>五、位置資訊（巡檢模式）</h2>
+<ul>
+  <li>只有在您選擇「巡檢」浮水印模式，且相機、浮水印編輯或手動加水印畫面開在前景時，本 App 才會取得裝置位置；離開這些畫面就停止，<strong>不在背景定位</strong>。</li>
+  <li>座標與地址只用來<strong>畫在照片的浮水印上</strong>，隨照片儲存在您的裝置本機；本 App <strong>不會把位置上傳到我們的伺服器</strong>，也不會分享或販售給第三方。</li>
+  <li>地址是透過 Android 系統內建的地址查詢服務（Geocoder，由裝置上的 Google 服務提供）以座標換算，查詢時座標會傳給該服務；本 App 不保存查詢紀錄。</li>
+  <li>定位權限可隨時在系統設定中關閉。關閉後巡檢浮水印的座標、地址會顯示「未授權定位」，其他功能不受影響。</li>
+</ul>
+
+<h2>六、當機診斷（Crash Reports）</h2>
 <p>為維持 App 穩定，本 App 可能透過 Firebase Crashlytics 收集匿名的當機診斷資訊（如裝置型號、作業系統版本、當機堆疊）。這些資訊<strong>不包含</strong>可識別個人身分的資料。</p>
 
-<h2>六、兒童隱私</h2>
+<h2>七、兒童隱私</h2>
 <p>本 App 並非針對 13 歲以下兒童設計，我們不會刻意收集兒童的個人資料。</p>
 
-<h2>七、政策變更</h2>
+<h2>八、政策變更</h2>
 <p>本政策如有更新，將於本頁面公布並更新上方「最後更新」日期。</p>
 
-<h2>八、聯絡我們</h2>
+<h2>九、聯絡我們</h2>
 <p>如對本隱私政策有任何疑問，請來信：<a href="mailto:dead1786@gmail.com">dead1786@gmail.com</a></p>
 
 <hr>
 
 <h1>Time Camera Privacy Policy</h1>
-<p class="updated en">Last updated: July 16, 2026</p>
+<p class="updated en">Last updated: November 5, 2026</p>
 <p class="en">"Time Camera" is a watermark camera tool for field engineering and maintenance documentation, provided by an independent developer.</p>
 <h2 class="en">Summary</h2>
 <ul class="en">
   <li>We do <strong>not</strong> collect personally identifiable information, require accounts, show ads, or use tracking SDKs.</li>
   <li>Your photos, videos, and watermark field content are stored <strong>locally on your device</strong> and are never uploaded to our servers.</li>
-  <li>Permissions used: Camera (capture), Microphone (video audio only), Storage/Photos (save & re-watermark), Network.</li>
+  <li>Permissions used: Camera (capture), Microphone (video audio only), Storage/Photos (save & re-watermark), Location (only in Inspection watermark mode), Network.</li>
   <li>Network is used only to (1) read a site-name list from a Google Sheets published CSV link you configure — read-only, no personal data sent — and (2) anonymous crash reporting via Firebase Crashlytics (no personal data).</li>
+  <li>Location is used only when you choose the Inspection watermark mode and the camera/editor screen is in the foreground (no background location). Coordinates and address are drawn on the photo watermark and stay on your device; they are not uploaded to our servers or shared. Addresses are looked up through Android's built-in Geocoder service, which receives the coordinates for that lookup.</li>
   <li>Not directed to children under 13.</li>
   <li>Contact: <a href="mailto:dead1786@gmail.com">dead1786@gmail.com</a></li>
 </ul>
