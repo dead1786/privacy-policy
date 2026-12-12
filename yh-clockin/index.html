@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YH打卡系統 — 隱私權政策</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif;
+         line-height: 1.8; max-width: 780px; margin: 0 auto; padding: 24px 20px 80px;
+         color: #1a1a1a; background: #fff; }
+  h1 { font-size: 1.6rem; border-bottom: 3px solid #10B981; padding-bottom: 10px; }
+  h2 { font-size: 1.2rem; margin-top: 32px; color: #047857; }
+  .updated { color: #666; font-size: 0.9rem; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: #047857; }
+  .en { color: #555; font-size: 0.92rem; }
+  hr { border: none; border-top: 1px solid #eee; margin: 40px 0; }
+</style>
+</head>
+<body>
+
+<h1>YH打卡系統 隱私權政策</h1>
+<p class="updated">最後更新：2026 年 12 月 13 日</p>
+
+<p>「YH打卡系統」（以下稱「本 App」，Android 套件名稱 com.yiheng.clockin）是益恆科技提供給公司內部員工使用的出勤打卡工具。帳號由公司人資／管理員建立，不開放一般大眾註冊。本政策說明本 App 收集哪些資料、如何使用與保護。</p>
+
+<h2>一、我們收集的資料</h2>
+<ul>
+  <li><strong>帳號與出勤資料</strong>：員工姓名、員工編號（UID）、所屬分區、上下班打卡時間與結果、請假／補打卡／遠端打卡申請內容、公告閱讀與意見回饋內容。</li>
+  <li><strong>精確位置（僅前景）</strong>：只有在您開啟打卡頁並按下打卡時，才取得 GPS 座標，用來確認是否位於指定打卡地點範圍內、以及偵測模擬定位。本 App <strong>不會在背景追蹤位置</strong>，也不申請背景位置權限。</li>
+  <li><strong>裝置識別與完整性資訊</strong>：首次登入時，本 App 會在手機安全晶片（Android Keystore／StrongBox、iOS Secure Enclave）中產生無法匯出的裝置金鑰，只上傳<strong>公鑰</strong>、手機型號、作業系統版本、App 版本，以及 Google Play Integrity／Apple App Attest 的驗證結果，用於「一個帳號只能綁定一台手機」與防止代打卡。</li>
+</ul>
+
+<h2>二、我們不收集的資料</h2>
+<ul>
+  <li><strong>生物辨識資料</strong>：指紋／臉部驗證完全由手機作業系統（BiometricPrompt、Face ID／Touch ID）在本機完成，本 App 與伺服器<strong>都不會收到、儲存或上傳</strong>任何指紋或臉部影像。</li>
+  <li>本 App 不讀取通訊錄、相簿、簡訊、通話紀錄，也沒有廣告或第三方追蹤 SDK。</li>
+</ul>
+
+<h2>三、資料用途</h2>
+<ul>
+  <li>出勤打卡與出勤紀錄、月統計、請假與補打卡審核等公司人資作業。</li>
+  <li>帳號安全：裝置綁定、偵測 root／越獄、模擬定位、非正版 App，防止代打卡與冒用。</li>
+  <li>系統公告與員工意見回饋處理。</li>
+</ul>
+
+<h2>四、資料分享</h2>
+<ul>
+  <li>資料只供益恆科技內部出勤管理與安全稽核使用，<strong>不會出售或分享給第三方</strong>做廣告或行銷。</li>
+  <li>為提供服務，資料存放於公司使用的雲端服務（Google Workspace／Google Apps Script、Vercel、Supabase）；裝置完整性驗證會呼叫 Google Play Integrity API 或 Apple App Attest。</li>
+</ul>
+
+<h2>五、資料傳輸與儲存安全</h2>
+<ul>
+  <li>App 與伺服器之間全程使用 HTTPS／TLS 加密傳輸。</li>
+  <li>手機上的登入憑證與快取資料以 Android Keystore（AES-256-GCM）／iOS Keychain 加密保存；登出時清除工作階段與快取。</li>
+  <li>裝置安全事件紀錄保留 180 天後自動刪除；出勤紀錄依公司人事規定與法令保存。</li>
+</ul>
+
+<h2>六、帳號與資料刪除</h2>
+<ul>
+  <li>員工帳號由公司人資／管理員管理。離職或需要停用、解除裝置綁定、刪除資料時，請聯絡公司管理員或寫信到下方信箱，我們會依公司規定與法令處理。</li>
+</ul>
+
+<h2>七、兒童隱私</h2>
+<p>本 App 僅供公司員工使用，不以 13 歲以下兒童為對象。</p>
+
+<h2>八、政策更新</h2>
+<p>本政策如有修改，會更新本頁並修改上方「最後更新」日期。</p>
+
+<h2>九、聯絡我們</h2>
+<p>益恆科技　電子郵件：<a href="mailto:kai8617kai@gmail.com">kai8617kai@gmail.com</a></p>
+
+<hr>
+
+<div class="en">
+<h2>Privacy Policy (English summary)</h2>
+<p>YH Clock-in (com.yiheng.clockin) is an internal employee attendance app of Yiheng Technology. Accounts are created by HR administrators; public sign-up is not available.</p>
+<ul>
+  <li><strong>Data collected</strong>: employee name and ID, region, clock-in/out records, leave and correction requests, feedback; precise location only in the foreground when you tap clock-in (no background location); device public key, device model, OS and app version, and Play Integrity / App Attest results for one-account-one-device binding and anti-fraud.</li>
+  <li><strong>Not collected</strong>: biometric data never leaves the device (verification is done by the OS); no contacts, photos, SMS, ads or third-party trackers.</li>
+  <li><strong>Sharing</strong>: used only for internal attendance management and security audit; never sold or shared for advertising. Stored with the company's cloud providers (Google Workspace / Apps Script, Vercel, Supabase).</li>
+  <li><strong>Security</strong>: HTTPS/TLS in transit; on-device data encrypted with Android Keystore / iOS Keychain; security event logs deleted after 180 days.</li>
+  <li><strong>Deletion</strong>: contact your company administrator or email us to deactivate the account, unbind the device or delete data.</li>
+  <li><strong>Contact</strong>: kai8617kai@gmail.com</li>
+</ul>
+</div>
+
+</body>
+</html>
